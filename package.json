@@ -12,7 +12,7 @@
     "mini-css-extract-plugin": "^2.10.2",
     "node-sass-tilde-importer": "^1.0.2",
     "pixrem": "^5.0.0",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.34",
     "postcss-loader": "^8.2.2",
     "postcss-preset-env": "^11.6.3",
     "sass": "^1.108.2",
