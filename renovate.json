@@ -25,6 +25,13 @@
       "groupName": "python"
     },
     {
+      "matchManagers": ["pep621"],
+      "matchPackageNames": ["django"],
+      "matchUpdateTypes": ["minor"],
+      "groupName": "django",
+      "automerge": false
+    },
+    {
       "matchManagers": ["npm"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "npm"
@@ -58,6 +65,11 @@
         "compose/local/docs/**",
         "compose/production/django/**"
       ],
+      "matchUpdateTypes": ["major", "minor"],
+      "enabled": false
+    },
+    {
+      "matchDepNames": ["python"],
       "matchUpdateTypes": ["major", "minor"],
       "enabled": false
     }
