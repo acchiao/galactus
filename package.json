@@ -2,7 +2,7 @@
   "name": "galactus",
   "version": "0.1.0",
   "devDependencies": {
-    "@babel/core": "^8.1.7",
+    "@babel/core": "^8.1.8",
     "@babel/preset-env": "^8.1.5",
     "@popperjs/core": "^2.10.2",
     "autoprefixer": "^10.7.1",
@@ -19,7 +19,7 @@
     "webpack": "^5.113.0",
     "webpack-bundle-tracker": "^3.2.4",
     "webpack-cli": "^7.3.3",
-    "webpack-dev-server": "^6.2.1",
+    "webpack-dev-server": "^6.3.0",
     "webpack-merge": "^6.0.1",
     "prettier": "^3.10.3"
   },
