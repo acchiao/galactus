@@ -34,7 +34,7 @@ dependencies = [
   "hiredis==3.5.0",
   "pillow==13.0.0",
   "psycopg[c]==3.3.11",
-  "python-slugify==9.2.1",
+  "python-slugify==10.0.1",
   "redis==8.2.1",
   "sentry-sdk==3.1.0",
   "uvicorn[standard]==0.58.0",
